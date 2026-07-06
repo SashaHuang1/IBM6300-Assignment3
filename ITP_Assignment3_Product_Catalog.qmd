@@ -1,0 +1,187 @@
+---
+title: "ITP-Shopify Store - Assignment 3 - Product Catalog Development"
+author: "Your Name"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-expand: 2
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: cosmo
+    code-fold: true
+    code-tools: true
+    code-overflow: wrap
+editor: visual
+execute:
+  freeze: auto
+  echo: false
+---
+
+# Introduction
+
+This report presents the product catalog developed for my Shopify practice store. The catalog includes eight products inspired by CPP Farm Store and similar farm retail businesses. Each product includes customer-friendly product descriptions, pricing, images, inventory information, and product organization details such as category, product type, vendor, and tags.
+
+> A strong product catalog helps customers understand product value, compare options, and make confident purchase decisions.
+
+::: callout-note
+The products in this report are used for educational purposes as part of the Shopify product catalog development assignment.
+:::
+
+# Product List
+
+Table @tbl-products shows the eight products added to the Shopify practice store.
+
+| Product Number | Product Title | Product Type | Vendor | Example Tags |
+|---:|----|----|----|----|
+| 1 | CPP 2018 Red Blend Horsehill | Wine | CPP Farm Store | Red Wine, Red Blend, 2018 Vintage, Horsehill |
+| 2 | Spicy Pickled Eggs FS 32 oz | Pickled Foods | CPP Farm Store | Pickled Eggs, Spicy, Protein Snack, Ready to Eat |
+| 3 | Strawberry Basket | Fresh Fruit | CPP Farm Store | Strawberries, Fresh Fruit, Produce, Seasonal |
+| 4 | Whole Milk 1/2 Gallon Rosa | Dairy | CPP Farm Store | Whole Milk, Dairy, Fresh Milk, 1/2 Gallon |
+| 5 | Fresh Purple Cauliflower | Fresh Vegetables | CPP Farm Store | Purple Cauliflower, Fresh Vegetables, Produce, Farm Fresh |
+| 6 | Farm Fresh Orange Juice | Juice | CPP Farm Store | Orange Juice, Farm Fresh, Juice, Beverage |
+| 7 | Pure Maple Syrup | Syrup | CPP Farm Store | Maple Syrup, Breakfast, Natural Sweetener, Pantry |
+| 8 | Fresh Avocado | Fresh Fruit | CPP Farm Store | Avocado, Fresh Fruit, Produce, Healthy |
+
+: Product list added to the Shopify practice store {#tbl-products}
+
+# Product Information Evidence
+
+This section includes screenshots from the Shopify product pages or product admin pages. The screenshots provide evidence that each product includes a title, description, price, product image, inventory or stock information, and product organization details.
+
+::: callout-tip
+If the image does not appear after rendering, check that the screenshot file name and extension match the file name used in this QMD file.
+:::
+
+## Product 1: CPP 2018 Red Blend Horsehill
+
+**Product Description**\
+Enjoy the rich character of the CPP 2018 Red Blend Horsehill, a smooth and well-balanced red wine crafted for everyday enjoyment or special occasions. This medium-bodied blend offers notes of ripe dark berries, subtle oak, and a hint of spice, creating a pleasant finish with every sip. It pairs well with grilled meats, pasta dishes, aged cheeses, or gatherings with friends.
+
+**Recommended Tags:** Red Wine, Red Blend, 2018 Vintage, Horsehill, Winery, Gift
+
+![Product 1 Screenshot 1](product1.png){#fig-product1 width="80%"}
+
+![Product 1 Screenshot 2](product1.1.png){#fig-product1-1 width="80%"}
+
+## Product 2: Spicy Pickled Eggs FS 32 oz
+
+**Product Description**\
+Add a bold kick to your favorite snacks with Spicy Pickled Eggs FS 32 oz. These flavorful pickled eggs are marinated in a tangy brine with a blend of spices that delivers just the right amount of heat. Packed in a convenient 32 oz jar, they are perfect for sharing, entertaining, or keeping on hand for a protein-rich snack.
+
+**Recommended Tags:** Pickled Eggs, Spicy, Protein Snack, Ready to Eat, 32 oz, Farm Store
+
+![Product 2 Screenshot 1](product2.png){#fig-product2 width="80%"}
+
+![Product 2 Screenshot 2](product2.2.png){#fig-product2-2 width="80%"}
+
+## Product 3: Strawberry Basket
+
+**Product Description**\
+Enjoy the fresh, sweet taste of our Strawberry Basket, filled with hand-selected strawberries picked for their vibrant color, juicy texture, and natural flavor. These strawberries are perfect for snacking, baking, smoothies, or adding to desserts. Carefully packed to maintain freshness and quality, this basket brings the taste of fresh farm produce straight to the customer.
+
+**Recommended Tags:** Strawberries, Fresh Fruit, Produce, Seasonal, Healthy Snack, Farm Fresh
+
+![Product 3 Screenshot 1](product3.png){#fig-product3 width="80%"}
+
+![Product 3 Screenshot 2](product3.3.png){#fig-product3-2 width="80%"}
+
+## Product 4: Whole Milk 1/2 Gallon Rosa
+
+**Product Description**\
+Enjoy the rich, creamy taste of Whole Milk 1/2 Gallon Rosa, a wholesome dairy choice for the whole family. Made from high-quality milk, it delivers a smooth texture and fresh flavor that is perfect for drinking, cooking, baking, or pouring over cereal. The half-gallon size makes it a convenient everyday staple for homes and kitchens.
+
+**Recommended Tags:** Whole Milk, Dairy, Fresh Milk, 1/2 Gallon, Farm Fresh, Rosa
+
+![Product 4 Screenshot 1](product4.png){#fig-product4 width="80%"}
+
+![Product 4 Screenshot 2](product4.4.png){#fig-product4-2 width="80%"}
+
+## Product 5: Fresh Purple Cauliflower
+
+**Product Description**\
+Brighten your meals with Fresh Purple Cauliflower, a colorful and nutritious vegetable that adds both flavor and visual appeal to any dish. With its vibrant purple florets and mild, slightly sweet taste, this cauliflower is perfect for roasting, steaming, stir-frying, or enjoying fresh in salads. It is also a healthy choice rich in fiber, vitamin C, and antioxidants.
+
+**Recommended Tags:** Purple Cauliflower, Fresh Vegetables, Produce, Farm Fresh, Healthy, Seasonal
+
+![Product 5 Screenshot 1](product5.png){#fig-product5 width="80%"}
+
+![Product 5 Screenshot 2](product5.5.png){#fig-product5-2 width="80%"}
+
+## Product 6: Farm Fresh Orange Juice
+
+**Product Description**\
+Start your day with the refreshing taste of Farm Fresh Orange Juice, made from carefully selected oranges for a naturally sweet and citrusy flavor. This juice is perfect for breakfast, snacks, or anytime customers want a refreshing drink. It can be served chilled, paired with breakfast, or used as a base for smoothies and recipes.
+
+**Recommended Tags:** Orange Juice, Farm Fresh, Juice, Beverage, Breakfast, Vitamin C
+
+![Product 6 Screenshot 1](product6.png){#fig-product6 width="80%"}
+
+![Product 6 Screenshot 2](product6.6.png){#fig-product6-2 width="80%"}
+
+## Product 7: Pure Maple Syrup
+
+**Product Description**\
+Enjoy the rich, natural sweetness of Pure Maple Syrup, made from carefully harvested maple sap and crafted to deliver a smooth, authentic flavor. It is perfect for pancakes, waffles, French toast, oatmeal, yogurt, and desserts. With its balanced sweetness, this syrup is a versatile pantry staple for breakfast, baking, and everyday recipes.
+
+**Recommended Tags:** Maple Syrup, Pure Maple Syrup, Breakfast, Natural Sweetener, Pancakes, Pantry
+
+![Product 7 Screenshot 1](product7.png){#fig-product7 width="80%"}
+
+![Product 7 Screenshot 2](product7.7.png){#fig-product7-2 width="80%"}
+
+## Product 8: Fresh Avocado
+
+**Product Description**\
+Enjoy the creamy texture and rich flavor of Fresh Avocado, carefully selected for quality and freshness. Naturally packed with healthy fats, fiber, and essential nutrients, avocados are a versatile ingredient that can be enjoyed in salads, sandwiches, smoothies, guacamole, or on toast. This product supports healthy meals and everyday cooking.
+
+**Recommended Tags:** Avocado, Fresh Fruit, Produce, Farm Fresh, Healthy, Green
+
+![Product 8 Screenshot 1](product8.png){#fig-product8 width="80%"}
+
+![Product 8 Screenshot 2](product8.8.png){#fig-product8-2 width="80%"}
+
+# Product Description Quality
+
+The product descriptions were written to be clear, useful, and customer-friendly. Each description explains what the product is, how it can be used, and why a customer may want to purchase it. For example, fresh produce descriptions focus on freshness, flavor, health benefits, and recipe uses, while packaged products highlight convenience, serving ideas, and everyday value. This approach helps customers quickly understand the product and imagine how it fits into their needs.
+
+# Assortment Strategy Reflection
+
+The assortment was designed to represent a small farm store that offers a mix of fresh produce, beverages, dairy, pantry items, and specialty products. Items such as strawberries, purple cauliflower, avocados, orange juice, and whole milk support everyday grocery needs, while products such as red wine, spicy pickled eggs, and pure maple syrup add variety and specialty appeal. These products belong together because they create a balanced farm store experience that combines fresh, local-style products with convenient packaged goods. This assortment can attract customers who are looking for fresh ingredients, healthy options, and unique items that feel connected to a farm retail concept.
+
+# CPP Farm Store Application Reflection
+
+CPP Farm Store should focus on presenting products online in a clear, accurate, and visually appealing way. High-quality product photos are important because customers cannot physically inspect the products before buying. Product descriptions should explain freshness, flavor, size, ingredients, possible uses, and storage information when appropriate. CPP Farm Store should also organize products into clear categories such as fresh fruit, vegetables, dairy, beverages, pantry items, and specialty goods so customers can browse easily. In addition, accurate pricing and inventory information can help customers trust the online store and make confident purchase decisions.
+
+# Appendix
+
+## Quarto Features Used
+
+This report uses several Quarto and HTML features, including:
+
+-   Table of contents
+-   Section numbering
+-   Headings and subheadings
+-   Tables with cross-referencing
+-   Product screenshots with figure references
+-   Blockquote formatting
+-   Callout blocks
+-   Lists
+-   Self-contained HTML using `embed-resources: true`
+-   HTML theme option
+-   Code tools and code overflow settings
+
+## Website and Repository Links
+
+Please replace the example URLs below with your actual GitHub Pages and GitHub Repository links.
+
+-   GitHub Pages: <https://yourusername.github.io/your-repository-name/>
+-   GitHub Repository: <https://github.com/yourusername/your-repository-name>
+
+## Image Source Note
+
+Product images and screenshots are included for educational purposes in this Shopify product catalog assignment.[^1]
+
+[^1]: This assignment is completed for educational practice in product catalog development.
